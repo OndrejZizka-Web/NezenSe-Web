@@ -112,7 +112,8 @@ main {
 
 .tile-description {
     margin-top: 0.75rem;
-    color: #5c6264;
+    color: #68777a;
+    font-style: italic;
 }
 
 .tile-expand-icon {
