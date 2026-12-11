@@ -1,30 +1,30 @@
 <?xml version="1.0"?>
 <rss version="2.0">
     <channel>
-        <title>Nezen.se</title>
-        <link>https://nezen.se</link>
-        <description>Věcný přehled právních a majetkových rizik manželství pro muže.</description>
+        <title>Nežeň se.</title>
+        <link>https://nezense.namiru.cz</link>
+        <description>Nenechte se ukecat. Nevěřte romantické propagandě. Manželství je k ničemu.</description>
         <language>cs</language>
         <item>
-            <title>Česká rozvodová novela platí od roku 2026: co se změnilo</title>
-            <link>https://nezen.se/blog/rozvodova-novela-2026.html</link>
-            <guid>https://nezen.se/blog/rozvodova-novela-2026.html</guid>
+            <title>Nežeň se. — méně sloganů, více ověřitelných informací</title>
+            <link>https://nezense.namiru.cz/blog/vitejte-na-nezen.html</link>
+            <guid>https://nezense.namiru.cz/blog/vitejte-na-nezen.html</guid>
             <pubDate>Fri, 11 Dec 2026 01:00:00 +0100</pubDate>
-            <description>Zákon č. 268/2025 Sb. změnil řízení o rozvodu a dětech; neznamená automatickou péči napůl.</description>
+            <description>Proč web vzniká a jak budeme rozlišovat data, právo, zkušenosti a názory.</description>
         </item>
         <item>
             <title>Nález Ústavního soudu 2026: neprokázané tvrzení samo o sobě není křivým obviněním</title>
-            <link>https://nezen.se/blog/ustavni-soud-krive-obvineni-2026.html</link>
-            <guid>https://nezen.se/blog/ustavni-soud-krive-obvineni-2026.html</guid>
+            <link>https://nezense.namiru.cz/blog/ustavni-soud-krive-obvineni-2026.html</link>
+            <guid>https://nezense.namiru.cz/blog/ustavni-soud-krive-obvineni-2026.html</guid>
             <pubDate>Fri, 11 Dec 2026 01:00:00 +0100</pubDate>
             <description>V květnu 2026 Ústavní soud zrušil odsouzení ženy za křivé obvinění; o pravdivosti původního tvrzení znovu rozhodnou obecné soudy.</description>
         </item>
         <item>
-            <title>Nezen.se začíná: méně sloganů, více ověřitelných informací</title>
-            <link>https://nezen.se/blog/vitejte-na-nezen.html</link>
-            <guid>https://nezen.se/blog/vitejte-na-nezen.html</guid>
+            <title>Česká rozvodová novela platí od roku 2026: co se změnilo</title>
+            <link>https://nezense.namiru.cz/blog/rozvodova-novela-2026.html</link>
+            <guid>https://nezense.namiru.cz/blog/rozvodova-novela-2026.html</guid>
             <pubDate>Fri, 11 Dec 2026 01:00:00 +0100</pubDate>
-            <description>Proč web vzniká a jak budeme rozlišovat data, právo, zkušenosti a názory.</description>
+            <description>Zákon č. 268/2025 Sb. změnil řízení o rozvodu a dětech; neznamená automatickou péči napůl.</description>
         </item>
     </channel>
 </rss>

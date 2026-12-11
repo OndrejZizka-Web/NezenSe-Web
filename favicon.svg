@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="27" fill="#fff"/>
+
+  <!-- Veil and hair -->
+  <path d="M21 20c0-8 5-12 11-12s11 4 11 12l4 20c-5-2-8-7-10-12H27c-2 5-5 10-10 12z"
+        fill="#edf0f2" stroke="#252a30" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M25 21c0-5 3-8 7-8s7 3 7 8c-2-2-4-3-7-3s-5 1-7 3z"
+        fill="#252a30"/>
+  <ellipse cx="32" cy="22" rx="5.5" ry="6.5" fill="#d9a17f"/>
+  <path d="M26.5 22c.5-4 2.4-6 5.5-6s5 2 5.5 6c-2-1.6-3.8-2.2-5.5-2.2s-3.5.6-5.5 2.2z"
+        fill="#252a30"/>
+
+  <!-- Wedding dress -->
+  <path d="M26 29c-4 1-7 4-8 8l-5 14h38l-5-14c-1-4-4-7-8-8l-6 4z"
+        fill="#dfe4e8" stroke="#252a30" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M27 29l5 4 5-4" fill="none" stroke="#252a30" stroke-width="1.5"/>
+
+  <!-- Prohibition mark -->
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#d62828" stroke-width="2.4"/>
+  <path d="M13 51 51 13" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/>
+</svg>
