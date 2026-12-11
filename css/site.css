@@ -69,7 +69,12 @@ main {
 }
 
 .intro {
-    margin-bottom: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.landing-about {
+    max-width: 70ch;
+    margin-bottom: 2.5rem;
 }
 
 .landing-tiles {
