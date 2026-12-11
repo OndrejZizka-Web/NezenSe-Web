@@ -68,6 +68,10 @@ main {
     padding: 3rem 0;
 }
 
+.home-main {
+    padding-top: 1.5rem;
+}
+
 .intro {
     margin-bottom: 1.5rem;
 }
